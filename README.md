@@ -1,7 +1,7 @@
 # nix-appimage
 
 Create an AppImage, bundling a derivation and all its dependencies into a single-file executable.
-Like [nix-bundle](https://github.com/matthewbauer/nix-bundle), but much faster and without the glibc dependency.
+Like [nix-bundle](https://github.com/nix-community/nix-bundle), but much faster and without the glibc dependency.
 
 ## Getting started
 
@@ -33,7 +33,7 @@ See mkAppImage.nix for details.
 ## Caveats
 
 OpenGL apps not being able to run on non-NixOS systems is a **known problem**, see https://github.com/NixOS/nixpkgs/issues/9415 and https://github.com/ralismark/nix-appimage/issues/5.
-You'll need to use something like [nixGL](https://github.com/guibou/nixGL).
+You'll need to use something like [nixGL](https://github.com/nix-community/nixGL).
 I have no plans to implement a solution myself, however PRs (e.g. to integrate nixGL, to bundling and bind-mounting `/run/opengl-driver`) are welcome.
 
 Additionally, we only make a best-effort attempt to copy in the relevant .desktop files and icons, so they may not be present.
